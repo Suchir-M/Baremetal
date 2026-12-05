@@ -1,3 +1,4 @@
+# Ignore generated STM32 build files
 *.o
 *.elf
 *.bin
